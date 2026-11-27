@@ -1,0 +1,14 @@
+    html {
+      background-color: var(--paper);
+      /* Subtle vintage dot-grid paper pattern */
+      background-image:
+        radial-gradient(rgba(56, 38, 59, 0.11) 1.2px, transparent 1.2px),
+        radial-gradient(circle at 10% 8%, rgba(255, 158, 187, 0.22) 0%, transparent 32%),
+        radial-gradient(circle at 90% 10%, rgba(255, 225, 132, 0.25) 0%, transparent 30%),
+        radial-gradient(circle at 80% 85%, rgba(215, 192, 255, 0.2) 0%, transparent 35%);
+      background-size: 22px 22px, 100% 100%, 100% 100%, 100% 100%;
+      color: var(--ink);
+      font-family: 'Fredoka', ui-rounded, system-ui, sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }

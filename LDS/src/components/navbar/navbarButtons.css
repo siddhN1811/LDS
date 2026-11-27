@@ -1,0 +1,51 @@
+.default{
+    
+    height: 5%;
+    width: 5%;
+    background-color: #FCE99A;
+    display: flex;
+    flex: auto;
+    flex-direction: column;
+    border-top-left-radius: 20px;
+    padding-top: 20px;
+    border-top-right-radius: 20px;
+    align-items: center;
+    border: rgb(0, 0, 0);
+    border-style: solid;
+    font-family: fantasy;
+    border-width: 2px;
+    font-size: x-large;
+    padding-bottom: 20px;
+    justify-content: center;
+    font-family: Fraunces, Georgia, serif;
+    font-weight: 700;
+        color: #372232;
+
+}
+.click{
+        color: #372232;
+
+    height: 5%;
+    width: 5%;
+    background-color: #FEF7E4;
+    display: flex;
+    flex: auto;
+    flex-direction: column;
+    border-top-left-radius: 20px;
+    padding-top: 20px;
+    border-top-right-radius: 20px;
+    align-items: center;
+    border: #372232;;
+    border-style: solid;
+    font-family: fantasy;
+    border-width: 2px;
+    font-size: x-large;
+    padding-bottom: 20px;
+    justify-content: center;
+    border-bottom: 0cap;
+    font-family: Fraunces, Georgia, serif;
+    font-weight: 700;
+    z-index: 10;
+    transform: scale(1.05);
+
+}

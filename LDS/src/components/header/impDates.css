@@ -1,0 +1,14 @@
+
+.header-container{
+    padding: 2rem;
+ height: 58rem;
+  background-color: #FEF7E4;
+  width: 60rem;
+  margin-left: 1rem;
+  border-style: solid;
+  border-radius: 10px;
+  border-width: 2px;
+  border-color: #372232;
+  z-index: 1;
+  
+}
