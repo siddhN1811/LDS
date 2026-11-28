@@ -4,13 +4,15 @@ import "./header.css";
 
 import AboutUs from "./aboutUs";
 import ImpDates from "./impDates";
+import OurPlaylist from "./ourPlaylist";
+import Movies from "./movies";
 
 const Header = ({ index }) => {
     const pages = [
         <AboutUs key="about" />,
         <ImpDates key="dates" />,
-        <div key="songs">Our Playlist</div>,
-        <div key="movies"><a href ="https://siddhn1811.github.io/S-M-s-couch/" target="_blank" rel="noopener noreferrer">Our Movie shelf</a></div>
+        <OurPlaylist key="songs"/>,
+        <Movies key="movies"/>
     ];
 
     return (

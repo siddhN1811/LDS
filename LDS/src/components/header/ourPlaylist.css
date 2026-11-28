@@ -1,0 +1,12 @@
+.playlist-parent-container{
+    display: flex;
+    justify-content: center;
+ 
+}
+
+
+.spotify-playlist-embed{
+height: 125vh;
+width: 50vw;
+
+}

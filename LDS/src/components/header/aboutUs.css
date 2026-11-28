@@ -119,3 +119,23 @@ h1, h2, h3 {
     color: var(--rose);
     font-weight: 700;
 }
+.rotate-flower{
+    display: inline-block;
+ color: palevioletred;
+ transition: transform 0.6s ease-in-out;
+
+ 
+}
+
+.rotate-flower:hover{
+  transform: rotate(180deg);
+}
+.enlarge-heart{
+      display: inline-block;
+
+     transition: transform 0.6s ease-in-out;
+
+}
+.enlarge-heart:hover{
+    transform: scale(1.2);
+}

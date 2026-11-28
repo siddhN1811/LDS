@@ -22,7 +22,7 @@ const Navbar = () => {
 
                 <div className="navbar-text">
                     <span>Mahi & Siddhanth </span>
-                    <span>✿</span>
+                    <span className="rotate-flower">✿</span>
                 </div>
 
                 <div className="navbar-child-buttons">

@@ -5,7 +5,7 @@ import "./aboutUs.css";
 const AboutUs = () => {
 
     const content = {
-        title: "A little story about us 🌸",
+        title: "A little story about us ",
 
         sections: [
             "It started with conversations. On a dating app of all things.",
@@ -20,7 +20,7 @@ const AboutUs = () => {
 
         highlight: "The best part? We're nowhere near the last chapter.",
         signature: "With love,",
-        signOff: "Your Somesea ;) ❤️"
+        signOff: "Your Somesea ;) "
     };
 
     return (
@@ -28,7 +28,7 @@ const AboutUs = () => {
 
             <div className="about-container">
 
-                <h1>{content.title}</h1>
+                <h1>{content.title}<span className="rotate-flower">🌸</span></h1>
 
                 <div className="story-content">
                     {content.sections.map((text, i) => (
@@ -42,7 +42,7 @@ const AboutUs = () => {
 
                 <div className="story-signature">
                     <p>{content.signature}</p>
-                    <p>{content.signOff}</p>
+                    <p>{content.signOff}<span className="enlarge-heart">❤️</span></p>
                 </div>
 
             </div>
