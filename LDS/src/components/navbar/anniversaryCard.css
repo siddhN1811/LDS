@@ -1,0 +1,30 @@
+.anniversary-card-container{
+    border: black;
+    width: 177px;
+    height: 193px;
+
+    top: 7vh;
+    left: 59vw;
+    position: absolute;
+    transform: rotate(-11deg);
+    background-color: #FFC5D3;
+    z-index: 1;
+}
+.anniversary-card-tape{
+border: black;
+    width: 95px;
+    height: 26px;
+    top: 5vh;
+    left: 60vw;
+    position: absolute;
+    transform: rotate(-11deg);
+    background-color: #ddee8aa1;
+    z-index: 10;
+}
+
+.anniversary-card-text{
+    padding: 23px;
+    padding-top: 43px;
+    font-size: 21px;
+    font-family: Fraunces, Georgia, serif;
+}
