@@ -4,7 +4,8 @@ import dayjs from 'dayjs';
 
 import { Link } from "react-router";
 import Header from "../header/header";
-import ourStoryImg from "../../assets/public/our_story_image_2.jpeg";
+import delhiBiennaleImage from "../../assets/public/delhi_biennale.jpeg";
+import ourStoryImg from "../../assets/public/our_story_image_2.jpeg";   
 
 const HeroContent = () => {
     const initialDuration = [{ days: '000' }, { hours: '00' }, { mins: '00' }, { sec: '00' }];
@@ -76,7 +77,7 @@ const HeroContent = () => {
 
                         />
                         <image
-                            href="src\assets\public\delhi_biennale.jpeg"
+                            href={delhiBiennaleImage}
                             x="60"
                             y="70"
                             width="600"
