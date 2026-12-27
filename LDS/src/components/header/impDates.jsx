@@ -1,11 +1,13 @@
 
 import React from "react";
 import "./impDates.css";
+import Timeline from "../timeline/timeline";
 
 const ImpDates = () => {
     return (
         <section className="imp-dates">
-            <h1>Our Timeline</h1>
+            
+            <Timeline/>
             <p></p>
         </section>
     );

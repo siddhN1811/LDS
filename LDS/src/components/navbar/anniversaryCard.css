@@ -8,7 +8,7 @@
     position: absolute;
     transform: rotate(-11deg);
     background-color: #FFC5D3;
-    z-index: 1;
+    z-index: 2;
 }
 .anniversary-card-tape{
 border: black;

@@ -1,8 +1,8 @@
-
 import React, { useState, useEffect } from "react";
 import "./navbar.css";
 import dayjs from 'dayjs';
 import duration from 'dayjs/plugin/duration';
+import { Link } from "react-router";
 
 dayjs.extend(duration);
 
@@ -14,7 +14,7 @@ const Navbar = () => {
     const [activeIndex, setActiveIndex] = useState(0);
     const [time, setTime] = useState(new Date());
     const [day, setDay] = useState(new Date().getDate());
-    const [month,setMonth] = useState("")
+    const [month, setMonth] = useState("")
     const buttons = [
         "About Us",
         "Our Dates",
@@ -65,7 +65,8 @@ const Navbar = () => {
                 <div className="navbar-container">
 
                     <div className="navbar-text">
-                        <span>Mahi & Siddhanth </span>
+                        <span><Link to="/" style={{ textDecoration: 'none', color: 'inherit' }}
+                        >Mahi & Siddhanth </Link></span>
                         <span className="rotate-flower">✿</span>
                     </div>
 
@@ -86,7 +87,7 @@ const Navbar = () => {
 
 
             </div>
-            {day==7?<AnniversaryCard number={month} />:null}
+            {day == 7 ? <AnniversaryCard number={month} /> : null}
         </div>
     );
 };

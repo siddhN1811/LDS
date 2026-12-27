@@ -32,7 +32,7 @@ h1, h2, h3 {
     border-radius: 5px;
 
     min-height: 50rem;
-    height: auto;
+    height: 95%;
 
     box-shadow:
         4px 5px 15px rgba(55, 34, 50, 0.12),
@@ -57,7 +57,7 @@ h1, h2, h3 {
 /* Content */
 .about-container {
     position: relative;
-    padding: 55px 65px 60px 110px;
+    padding: 10px 65px 10px 110px;
 }
 
 /* Heading */
@@ -139,3 +139,4 @@ h1, h2, h3 {
 .enlarge-heart:hover{
     transform: scale(1.2);
 }
+

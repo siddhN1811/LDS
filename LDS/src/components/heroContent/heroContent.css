@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+        font-family: Fraunces, Georgia, serif;
+
+}
+
+.main-container {
+    width: 100%;
+    height: 270vh;
+    ;
+}
+
+.top-half-break,
+.top-half-break svg {
+  margin: 0;
+  padding: 0;
+}   
+.top-half-break svg {
+  width: 100%;
+  display: block;
+}    
+.short-middle-text {
+  margin: 0;
+  /* or position: absolute; to overlay instead of push down */
+}   
+.short-middle-text {
+    background-color: #F2EADD;
+    color: #1B314E;
+    height: 15vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 25%;
+    padding-right: 25%;
+    font-size: large;
+}
+
+.top-half-break {
+    text-align: center;
+    padding-bottom: 10%;
+}
+
+.count-down-timer-container {
+    margin-left: 25%;
+    margin-top: -17%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+.count-down-timer-inner-container {
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.count-down-timer-text {
+    color: rgb(193, 209, 222);
+    font-size: 1.2rem;
+    font-weight: 50;
+}
+
+.count-down-timer {
+    color: aliceblue;
+    font-size: 5rem;
+    font-weight: 800;
+    min-width: 10vw;
+
+}
+
+.counter-caption {
+    color: rgb(193, 209, 222);
+    font-size: 0.9 rem;
+    font-weight: 10;
+}
+
+.our-story-container {
+    background-color: #F2EADD;
+    padding-bottom: 13vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+
+}
+.top-half-break{
+        background-color: #F2EADD;
+
+}
+.our-story-image {
+    width: 30vw;
+    height: 70vh;
+    border-radius: 20px;
+}
+
+.our-story-image-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    width:100%;
+        margin-left: 10%    ;
+
+}
+.our-story-text{
+    padding-bottom: 5%;
+    font-size: xxx-large;
+    font-weight: 600;
+
+}
+
+.our-story-image-caption{
+    margin-left: 5%    ;
+}

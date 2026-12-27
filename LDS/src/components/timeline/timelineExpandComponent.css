@@ -1,0 +1,7 @@
+.main-timeline-expand-container{
+    border: solid;
+    border-color: black;
+    border-width: 10px;
+    height: 50vh;
+    width: 40vw;
+}

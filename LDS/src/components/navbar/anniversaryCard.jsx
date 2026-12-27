@@ -2,7 +2,7 @@ import "./anniversaryCard.css";
 import React from "react";
 
 
-const AnniversaryCard = ({number}) => {
+const AnniversaryCard = ({ number }) => {
 
     return (
         <div>
