@@ -6,7 +6,7 @@ import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
-
+import ourStoryImg from "../../assets/public/our_story_image_2.jpeg";   
 const Timeline = () => {
   return (
     <section id="design-section" className="design-section">
@@ -27,18 +27,18 @@ const Timeline = () => {
                   pagination={{ clickable: true }}
                   autoplay={{ delay: 3000 }}
                 >
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
                 </Swiper>
               </div>
             </div>
@@ -70,18 +70,18 @@ const Timeline = () => {
                   pagination={{ clickable: true }}
                   autoplay={{ delay: 3000 }}
                 >
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
                 </Swiper>
               </div>
             </div>
@@ -106,18 +106,18 @@ const Timeline = () => {
                   pagination={{ clickable: true }}
                   autoplay={{ delay: 3000 }}
                 >
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
                 </Swiper>
               </div>
             </div>
@@ -150,18 +150,18 @@ const Timeline = () => {
                   pagination={{ clickable: true }}
                   autoplay={{ delay: 3000 }}
                 >
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
-                  <SwiperSlide><img className="timeline-expand-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
+                  <SwiperSlide><img className="timeline-expand-image" src={ourStoryImg} alt="Logo" /></SwiperSlide>
                 </Swiper>
               </div>
             </div>

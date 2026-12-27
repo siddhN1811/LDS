@@ -4,6 +4,7 @@ import dayjs from 'dayjs';
 
 import { Link } from "react-router";
 import Header from "../header/header";
+import ourStoryImg from "../../assets/public/our_story_image_2.jpeg";   
 
 const HeroContent = () => {
     const initialDuration = [{ days: '000' }, { hours: '00' }, { mins: '00' }, { sec: '00' }];
@@ -136,7 +137,7 @@ const HeroContent = () => {
                         <p>Our Story</p>
                     </div>
                     <div className="our-story-image-container">
-                        <img className="our-story-image" src="src\assets\public\our_story_image_2.jpeg" alt="Logo" />
+                        <img className="our-story-image" src={ourStoryImg} alt="Logo" />
                         {/* <img className="our-story-image" src="https://randomimageurl.com/storage/images/originals/high-detail-textures-of-snow-drifts-and-crystalline-frost-in-winters-lzMI1Jku.webp" alt="Logo" /> */}
                         <p className="our-story-image-caption">
                             It started off in a very unusual way. We met over a dating app. Had conversations, and found that we like those conversations.
