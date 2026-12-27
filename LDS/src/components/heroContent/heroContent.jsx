@@ -4,7 +4,7 @@ import dayjs from 'dayjs';
 
 import { Link } from "react-router";
 import Header from "../header/header";
-import ourStoryImg from "../../assets/public/our_story_image_2.jpeg";   
+import ourStoryImg from "../../assets/public/our_story_image_2.jpeg";
 
 const HeroContent = () => {
     const initialDuration = [{ days: '000' }, { hours: '00' }, { mins: '00' }, { sec: '00' }];
@@ -75,9 +75,21 @@ const HeroContent = () => {
 
 
                         />
+                        <image
+                            href="src\assets\public\delhi_biennale.jpeg"
+                            x="60"
+                            y="70"
+                            width="600"
+                            height="550"
+                            preserveAspectRatio="none"
+                            clip-path="inset(0 round 40px)"
+                            
+                            
+
+                        />
                     </svg>
-                    <div className="short-middle-text"> 
-                        Our lives are a story filled with chapters, and for every chapter that ends, 
+                    <div className="short-middle-text">
+                        Our lives are a story filled with chapters, and for every chapter that ends,
                         there is a new one out there waiting to be read. We are a part of each other's lifes' current chapter, and I hope
                         we stay a part of all of the chapters to come untill our last, after which the story finishes.
 
@@ -143,8 +155,8 @@ const HeroContent = () => {
                             It started off in a very unusual way. We met over a dating app. Had conversations, and found that we like those conversations.
                             Then after meeting in Mumbai it cemented that fact.
 
-                            
-                             <Link to="/aboutUs"> For more</Link> </p>
+
+                            <Link to="/aboutUs"> For more</Link> </p>
                     </div>
                 </div>
             </div>

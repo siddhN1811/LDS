@@ -115,3 +115,14 @@
 .our-story-image-caption{
     margin-left: 5%    ;
 }
+
+
+.hero-image{
+    border: solid;
+    border-color: white;
+    border-width: 100px;
+    width: 40vw;
+    height: auto;
+    border-radius: 50px;
+
+}
